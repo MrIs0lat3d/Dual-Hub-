@@ -1,1 +1,750 @@
-print("W.I.P")
+--==================================================
+-- GUI TO LUA
+-- Made By PlushEdits
+--==================================================
+
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
+
+local oldGui = playerGui:FindFirstChild("ScreenGui")
+
+if oldGui then
+	oldGui:Destroy()
+end
+
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "ScreenGui"
+pcall(function() ScreenGui.IgnoreGuiInset = false end)
+pcall(function() ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling end)
+pcall(function() ScreenGui.ResetOnSpawn = true end)
+pcall(function() ScreenGui.DisplayOrder = 0 end)
+pcall(function() ScreenGui.Enabled = true end)
+
+ScreenGui.Parent = playerGui
+
+local Main = Instance.new("Frame")
+Main.Name = "Main"
+pcall(function() Main.LayoutOrder = 0 end)
+pcall(function() Main.Active = false end)
+pcall(function() Main.ZIndex = 1 end)
+pcall(function() Main.BorderSizePixel = 0 end)
+pcall(function() Main.BackgroundColor3 = Color3.new(1, 1, 1) end)
+pcall(function() Main.Size = UDim2.new(0, 323, 0, 205) end)
+pcall(function() Main.ClipsDescendants = false end)
+pcall(function() Main.BorderColor3 = Color3.new(0, 0, 0) end)
+pcall(function() Main.Rotation = 0 end)
+pcall(function() Main.BackgroundTransparency = 1 end)
+pcall(function() Main.Position = UDim2.new(0.36363637447357178, 0, 0.37590360641479492, 0) end)
+pcall(function() Main.SizeConstraint = Enum.SizeConstraint.RelativeXY end)
+pcall(function() Main.Visible = true end)
+pcall(function() Main.Transparency = 1 end)
+pcall(function() Main.SelectionOrder = 0 end)
+pcall(function() Main.BorderMode = Enum.BorderMode.Outline end)
+pcall(function() Main.AnchorPoint = Vector2.new(0, 0) end)
+pcall(function() Main.Selectable = false end)
+pcall(function() Main.AutomaticSize = Enum.AutomaticSize.None end)
+pcall(function() Main.Style = Enum.FrameStyle.Custom end)
+Main.Parent = ScreenGui
+
+local Loading = Instance.new("Frame")
+Loading.Name = "Loading"
+pcall(function() Loading.LayoutOrder = 0 end)
+pcall(function() Loading.Active = false end)
+pcall(function() Loading.ZIndex = 1 end)
+pcall(function() Loading.BorderSizePixel = 0 end)
+pcall(function() Loading.BackgroundColor3 = Color3.new(1, 1, 1) end)
+pcall(function() Loading.Size = UDim2.new(0, 323, 0, 205) end)
+pcall(function() Loading.ClipsDescendants = false end)
+pcall(function() Loading.BorderColor3 = Color3.new(0, 0, 0) end)
+pcall(function() Loading.Rotation = 0 end)
+pcall(function() Loading.BackgroundTransparency = 0 end)
+pcall(function() Loading.Position = UDim2.new(0.0014072099002078176, 0, 0.00029386195819824934, 0) end)
+pcall(function() Loading.SizeConstraint = Enum.SizeConstraint.RelativeXY end)
+pcall(function() Loading.Visible = true end)
+pcall(function() Loading.Transparency = 0 end)
+pcall(function() Loading.SelectionOrder = 0 end)
+pcall(function() Loading.BorderMode = Enum.BorderMode.Outline end)
+pcall(function() Loading.AnchorPoint = Vector2.new(0, 0) end)
+pcall(function() Loading.Selectable = false end)
+pcall(function() Loading.AutomaticSize = Enum.AutomaticSize.None end)
+pcall(function() Loading.Style = Enum.FrameStyle.Custom end)
+Loading.Parent = Main
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+pcall(function() UICorner.CornerRadius = UDim.new(0, 6) end)
+UICorner.Parent = Loading
+
+local UIShadow = Instance.new("UIShadow")
+UIShadow.Name = "UIShadow"
+pcall(function() UIShadow.ZIndex = -1 end)
+pcall(function() UIShadow.Offset = UDim2.new(0, 0, 0, 0) end)
+pcall(function() UIShadow.Transparency = 0.5 end)
+pcall(function() UIShadow.Color = Color3.new(0, 0, 0) end)
+pcall(function() UIShadow.Enabled = true end)
+UIShadow.Parent = Loading
+
+local UIGradient = Instance.new("UIGradient")
+UIGradient.Name = "UIGradient"
+pcall(function() UIGradient.Offset = Vector2.new(0, 0) end)
+pcall(function() UIGradient.Transparency = NumberSequence.new({NumberSequenceKeypoint.new(0, 0, 0), NumberSequenceKeypoint.new(1, 0, 0)}) end)
+pcall(function() UIGradient.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.new(0.08235294371843338, 0.08235294371843338, 0.08235294371843338)), ColorSequenceKeypoint.new(1, Color3.new(0.13725490868091583, 0.13725490868091583, 0.13725490868091583))}) end)
+UIGradient.Parent = Loading
+
+local Logo = Instance.new("ImageLabel")
+Logo.Name = "Logo"
+pcall(function() Logo.LayoutOrder = 0 end)
+pcall(function() Logo.Active = false end)
+pcall(function() Logo.ZIndex = 1 end)
+pcall(function() Logo.BorderSizePixel = 0 end)
+pcall(function() Logo.BackgroundColor3 = Color3.new(1, 1, 1) end)
+pcall(function() Logo.ImageTransparency = 0 end)
+pcall(function() Logo.Image = "rbxassetid://130130816277881" end)
+pcall(function() Logo.TileSize = UDim2.new(1, 0, 1, 0) end)
+pcall(function() Logo.Size = UDim2.new(0, 126, 0, 126) end)
+pcall(function() Logo.ClipsDescendants = false end)
+pcall(function() Logo.BorderColor3 = Color3.new(0, 0, 0) end)
+pcall(function() Logo.Rotation = 0 end)
+pcall(function() Logo.BackgroundTransparency = 1 end)
+pcall(function() Logo.Position = UDim2.new(0.30340558290481567, 0, 0, 0) end)
+pcall(function() Logo.SliceScale = 1 end)
+pcall(function() Logo.ResampleMode = Enum.ResamplerMode.Default end)
+pcall(function() Logo.SizeConstraint = Enum.SizeConstraint.RelativeXY end)
+pcall(function() Logo.ScaleType = Enum.ScaleType.Stretch end)
+pcall(function() Logo.Visible = true end)
+pcall(function() Logo.Transparency = 1 end)
+pcall(function() Logo.SelectionOrder = 0 end)
+pcall(function() Logo.BorderMode = Enum.BorderMode.Outline end)
+pcall(function() Logo.AnchorPoint = Vector2.new(0, 0) end)
+pcall(function() Logo.Selectable = false end)
+pcall(function() Logo.ImageRectSize = Vector2.new(0, 0) end)
+pcall(function() Logo.AutomaticSize = Enum.AutomaticSize.None end)
+pcall(function() Logo.SliceCenter = Rect.new(0, 0, 0, 0) end)
+pcall(function() Logo.ImageColor3 = Color3.new(1, 1, 1) end)
+pcall(function() Logo.ImageRectOffset = Vector2.new(0, 0) end)
+Logo.Parent = Loading
+
+local Circle = Instance.new("ImageLabel")
+Circle.Name = "Circle"
+pcall(function() Circle.LayoutOrder = 0 end)
+pcall(function() Circle.Active = false end)
+pcall(function() Circle.ZIndex = 1 end)
+pcall(function() Circle.BorderSizePixel = 0 end)
+pcall(function() Circle.BackgroundColor3 = Color3.new(1, 1, 1) end)
+pcall(function() Circle.ImageTransparency = 0 end)
+pcall(function() Circle.Image = "http://www.roblox.com/asset/?id=138092500933483" end)
+pcall(function() Circle.TileSize = UDim2.new(1, 0, 1, 0) end)
+pcall(function() Circle.Size = UDim2.new(0, 45, 0, 45) end)
+pcall(function() Circle.ClipsDescendants = false end)
+pcall(function() Circle.BorderColor3 = Color3.new(0, 0, 0) end)
+pcall(function() Circle.Rotation = 0 end)
+pcall(function() Circle.BackgroundTransparency = 1 end)
+pcall(function() Circle.Position = UDim2.new(0.49690401554107666, 0, 0.87560975551605225, 0) end)
+pcall(function() Circle.SliceScale = 1 end)
+pcall(function() Circle.ResampleMode = Enum.ResamplerMode.Default end)
+pcall(function() Circle.SizeConstraint = Enum.SizeConstraint.RelativeXY end)
+pcall(function() Circle.ScaleType = Enum.ScaleType.Fit end)
+pcall(function() Circle.Visible = true end)
+pcall(function() Circle.Transparency = 1 end)
+pcall(function() Circle.SelectionOrder = 0 end)
+pcall(function() Circle.BorderMode = Enum.BorderMode.Outline end)
+pcall(function() Circle.AnchorPoint = Vector2.new(0.5, 1) end)
+pcall(function() Circle.Selectable = false end)
+pcall(function() Circle.ImageRectSize = Vector2.new(63, 63) end)
+pcall(function() Circle.AutomaticSize = Enum.AutomaticSize.None end)
+pcall(function() Circle.SliceCenter = Rect.new(0, 0, 0, 0) end)
+pcall(function() Circle.ImageColor3 = Color3.new(1, 1, 1) end)
+pcall(function() Circle.ImageRectOffset = Vector2.new(0, 0) end)
+Circle.Parent = Loading
+
+local KeySystem = Instance.new("Frame")
+KeySystem.Name = "KeySystem"
+pcall(function() KeySystem.LayoutOrder = 0 end)
+pcall(function() KeySystem.Active = false end)
+pcall(function() KeySystem.ZIndex = 1 end)
+pcall(function() KeySystem.BorderSizePixel = 0 end)
+pcall(function() KeySystem.BackgroundColor3 = Color3.new(1, 1, 1) end)
+pcall(function() KeySystem.Size = UDim2.new(0, 323, 0, 205) end)
+pcall(function() KeySystem.ClipsDescendants = false end)
+pcall(function() KeySystem.BorderColor3 = Color3.new(0, 0, 0) end)
+pcall(function() KeySystem.Rotation = 0 end)
+pcall(function() KeySystem.BackgroundTransparency = 0 end)
+pcall(function() KeySystem.Position = UDim2.new(0.0014072099002078176, 0, 0.00029386195819824934, 0) end)
+pcall(function() KeySystem.SizeConstraint = Enum.SizeConstraint.RelativeXY end)
+pcall(function() KeySystem.Visible = false end)
+pcall(function() KeySystem.Transparency = 0 end)
+pcall(function() KeySystem.SelectionOrder = 0 end)
+pcall(function() KeySystem.BorderMode = Enum.BorderMode.Outline end)
+pcall(function() KeySystem.AnchorPoint = Vector2.new(0, 0) end)
+pcall(function() KeySystem.Selectable = false end)
+pcall(function() KeySystem.AutomaticSize = Enum.AutomaticSize.None end)
+pcall(function() KeySystem.Style = Enum.FrameStyle.Custom end)
+KeySystem.Parent = Main
+
+local UICorner_2 = Instance.new("UICorner")
+UICorner_2.Name = "UICorner"
+pcall(function() UICorner_2.CornerRadius = UDim.new(0, 6) end)
+UICorner_2.Parent = KeySystem
+
+local UIShadow_2 = Instance.new("UIShadow")
+UIShadow_2.Name = "UIShadow"
+pcall(function() UIShadow_2.ZIndex = -1 end)
+pcall(function() UIShadow_2.Offset = UDim2.new(0, 0, 0, 0) end)
+pcall(function() UIShadow_2.Transparency = 0.5 end)
+pcall(function() UIShadow_2.Color = Color3.new(0, 0, 0) end)
+pcall(function() UIShadow_2.Enabled = true end)
+UIShadow_2.Parent = KeySystem
+
+local UIGradient_2 = Instance.new("UIGradient")
+UIGradient_2.Name = "UIGradient"
+pcall(function() UIGradient_2.Offset = Vector2.new(0, 0) end)
+pcall(function() UIGradient_2.Transparency = NumberSequence.new({NumberSequenceKeypoint.new(0, 0, 0), NumberSequenceKeypoint.new(1, 0, 0)}) end)
+pcall(function() UIGradient_2.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.new(0.08235294371843338, 0.08235294371843338, 0.08235294371843338)), ColorSequenceKeypoint.new(1, Color3.new(0.13725490868091583, 0.13725490868091583, 0.13725490868091583))}) end)
+UIGradient_2.Parent = KeySystem
+
+local Logo_2 = Instance.new("ImageLabel")
+Logo_2.Name = "Logo"
+pcall(function() Logo_2.LayoutOrder = 0 end)
+pcall(function() Logo_2.Active = false end)
+pcall(function() Logo_2.ZIndex = 1 end)
+pcall(function() Logo_2.BorderSizePixel = 0 end)
+pcall(function() Logo_2.BackgroundColor3 = Color3.new(1, 1, 1) end)
+pcall(function() Logo_2.ImageTransparency = 0 end)
+pcall(function() Logo_2.Image = "rbxassetid://130130816277881" end)
+pcall(function() Logo_2.TileSize = UDim2.new(1, 0, 1, 0) end)
+pcall(function() Logo_2.Size = UDim2.new(0, 79, 0, 75) end)
+pcall(function() Logo_2.ClipsDescendants = false end)
+pcall(function() Logo_2.BorderColor3 = Color3.new(0, 0, 0) end)
+pcall(function() Logo_2.Rotation = 0 end)
+pcall(function() Logo_2.BackgroundTransparency = 1 end)
+pcall(function() Logo_2.Position = UDim2.new(0, 0, 0, 0) end)
+pcall(function() Logo_2.SliceScale = 1 end)
+pcall(function() Logo_2.ResampleMode = Enum.ResamplerMode.Default end)
+pcall(function() Logo_2.SizeConstraint = Enum.SizeConstraint.RelativeXY end)
+pcall(function() Logo_2.ScaleType = Enum.ScaleType.Stretch end)
+pcall(function() Logo_2.Visible = true end)
+pcall(function() Logo_2.Transparency = 1 end)
+pcall(function() Logo_2.SelectionOrder = 0 end)
+pcall(function() Logo_2.BorderMode = Enum.BorderMode.Outline end)
+pcall(function() Logo_2.AnchorPoint = Vector2.new(0, 0) end)
+pcall(function() Logo_2.Selectable = false end)
+pcall(function() Logo_2.ImageRectSize = Vector2.new(0, 0) end)
+pcall(function() Logo_2.AutomaticSize = Enum.AutomaticSize.None end)
+pcall(function() Logo_2.SliceCenter = Rect.new(0, 0, 0, 0) end)
+pcall(function() Logo_2.ImageColor3 = Color3.new(1, 1, 1) end)
+pcall(function() Logo_2.ImageRectOffset = Vector2.new(0, 0) end)
+Logo_2.Parent = KeySystem
+
+local TextLabel = Instance.new("TextLabel")
+TextLabel.Name = "TextLabel"
+pcall(function() TextLabel.LayoutOrder = 0 end)
+pcall(function() TextLabel.TextWrapped = true end)
+pcall(function() TextLabel.LineHeight = 1 end)
+pcall(function() TextLabel.Active = false end)
+pcall(function() TextLabel.TextTruncate = Enum.TextTruncate.None end)
+pcall(function() TextLabel.ZIndex = 1 end)
+pcall(function() TextLabel.BorderSizePixel = 0 end)
+pcall(function() TextLabel.TextYAlignment = Enum.TextYAlignment.Center end)
+pcall(function() TextLabel.BackgroundColor3 = Color3.new(1, 1, 1) end)
+pcall(function() TextLabel.TextTransparency = 0 end)
+pcall(function() TextLabel.Size = UDim2.new(0, 200, 0, 50) end)
+pcall(function() TextLabel.ClipsDescendants = false end)
+pcall(function() TextLabel.BorderColor3 = Color3.new(0, 0, 0) end)
+pcall(function() TextLabel.Rotation = 0 end)
+pcall(function() TextLabel.Font = Enum.Font.Michroma end)
+pcall(function() TextLabel.BackgroundTransparency = 1 end)
+pcall(function() TextLabel.Position = UDim2.new(0.30340558290481567, 0, 0.058536585420370102, 0) end)
+pcall(function() TextLabel.MaxVisibleGraphemes = -1 end)
+pcall(function() TextLabel.TextStrokeTransparency = 0 end)
+pcall(function() TextLabel.SizeConstraint = Enum.SizeConstraint.RelativeXY end)
+pcall(function() TextLabel.Visible = true end)
+pcall(function() TextLabel.Transparency = 1 end)
+pcall(function() TextLabel.SelectionOrder = 0 end)
+pcall(function() TextLabel.TextScaled = true end)
+pcall(function() TextLabel.FontFace = Font.new("rbxasset://fonts/families/Michroma.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal) end)
+pcall(function() TextLabel.BorderMode = Enum.BorderMode.Outline end)
+pcall(function() TextLabel.AnchorPoint = Vector2.new(0, 0) end)
+pcall(function() TextLabel.Selectable = false end)
+pcall(function() TextLabel.AutomaticSize = Enum.AutomaticSize.None end)
+pcall(function() TextLabel.RichText = false end)
+pcall(function() TextLabel.TextColor3 = Color3.new(1, 1, 1) end)
+pcall(function() TextLabel.Text = "Key System" end)
+pcall(function() TextLabel.TextStrokeColor3 = Color3.new(0, 0, 0) end)
+pcall(function() TextLabel.TextXAlignment = Enum.TextXAlignment.Center end)
+pcall(function() TextLabel.TextSize = 14 end)
+TextLabel.Parent = KeySystem
+
+local KeyField = Instance.new("TextBox")
+KeyField.Name = "KeyField"
+pcall(function() KeyField.LayoutOrder = 0 end)
+pcall(function() KeyField.TextWrapped = true end)
+pcall(function() KeyField.LineHeight = 1 end)
+pcall(function() KeyField.Active = true end)
+pcall(function() KeyField.TextTruncate = Enum.TextTruncate.None end)
+pcall(function() KeyField.ZIndex = 1 end)
+pcall(function() KeyField.BorderSizePixel = 0 end)
+pcall(function() KeyField.TextYAlignment = Enum.TextYAlignment.Center end)
+pcall(function() KeyField.BackgroundColor3 = Color3.new(1, 1, 1) end)
+pcall(function() KeyField.TextTransparency = 0 end)
+pcall(function() KeyField.Size = UDim2.new(0, 289, 0, 40) end)
+pcall(function() KeyField.ClipsDescendants = false end)
+pcall(function() KeyField.BorderColor3 = Color3.new(0, 0, 0) end)
+pcall(function() KeyField.Rotation = 0 end)
+pcall(function() KeyField.Font = Enum.Font.Michroma end)
+pcall(function() KeyField.BackgroundTransparency = 0 end)
+pcall(function() KeyField.Position = UDim2.new(0.049535602331161499, 0, 0.37560975551605225, 0) end)
+pcall(function() KeyField.MaxVisibleGraphemes = -1 end)
+pcall(function() KeyField.TextStrokeTransparency = 1 end)
+pcall(function() KeyField.SizeConstraint = Enum.SizeConstraint.RelativeXY end)
+pcall(function() KeyField.Visible = true end)
+pcall(function() KeyField.Transparency = 0 end)
+pcall(function() KeyField.SelectionOrder = 0 end)
+pcall(function() KeyField.TextScaled = true end)
+pcall(function() KeyField.FontFace = Font.new("rbxasset://fonts/families/Michroma.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal) end)
+pcall(function() KeyField.BorderMode = Enum.BorderMode.Outline end)
+pcall(function() KeyField.AnchorPoint = Vector2.new(0, 0) end)
+pcall(function() KeyField.Selectable = true end)
+pcall(function() KeyField.AutomaticSize = Enum.AutomaticSize.None end)
+pcall(function() KeyField.RichText = false end)
+pcall(function() KeyField.TextColor3 = Color3.new(0, 0, 0) end)
+pcall(function() KeyField.Text = "" end)
+pcall(function() KeyField.TextStrokeColor3 = Color3.new(0, 0, 0) end)
+pcall(function() KeyField.TextXAlignment = Enum.TextXAlignment.Center end)
+pcall(function() KeyField.TextSize = 14 end)
+KeyField.Parent = KeySystem
+
+local UICorner_3 = Instance.new("UICorner")
+UICorner_3.Name = "UICorner"
+pcall(function() UICorner_3.CornerRadius = UDim.new(0, 8) end)
+UICorner_3.Parent = KeyField
+
+local UIGradient_3 = Instance.new("UIGradient")
+UIGradient_3.Name = "UIGradient"
+pcall(function() UIGradient_3.Offset = Vector2.new(0, 0) end)
+pcall(function() UIGradient_3.Transparency = NumberSequence.new({NumberSequenceKeypoint.new(0, 0, 0), NumberSequenceKeypoint.new(1, 0, 0)}) end)
+pcall(function() UIGradient_3.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.new(0.24705882370471954, 0.24705882370471954, 0.24705882370471954)), ColorSequenceKeypoint.new(1, Color3.new(0.364705890417099, 0.364705890417099, 0.364705890417099))}) end)
+UIGradient_3.Parent = KeyField
+
+local EnterKey = Instance.new("TextButton")
+EnterKey.Name = "EnterKey"
+pcall(function() EnterKey.LayoutOrder = 0 end)
+pcall(function() EnterKey.TextWrapped = true end)
+pcall(function() EnterKey.LineHeight = 1 end)
+pcall(function() EnterKey.Active = true end)
+pcall(function() EnterKey.TextTruncate = Enum.TextTruncate.None end)
+pcall(function() EnterKey.ZIndex = 1 end)
+pcall(function() EnterKey.BorderSizePixel = 0 end)
+pcall(function() EnterKey.Modal = false end)
+pcall(function() EnterKey.TextYAlignment = Enum.TextYAlignment.Center end)
+pcall(function() EnterKey.BackgroundColor3 = Color3.new(1, 1, 1) end)
+pcall(function() EnterKey.TextTransparency = 0 end)
+pcall(function() EnterKey.Size = UDim2.new(0, 200, 0, 28) end)
+pcall(function() EnterKey.ClipsDescendants = false end)
+pcall(function() EnterKey.BorderColor3 = Color3.new(0, 0, 0) end)
+pcall(function() EnterKey.Rotation = 0 end)
+pcall(function() EnterKey.Font = Enum.Font.Michroma end)
+pcall(function() EnterKey.BackgroundTransparency = 0 end)
+pcall(function() EnterKey.Position = UDim2.new(0.18575851619243622, 0, 0.62926828861236572, 0) end)
+pcall(function() EnterKey.MaxVisibleGraphemes = -1 end)
+pcall(function() EnterKey.TextStrokeTransparency = 1 end)
+pcall(function() EnterKey.SizeConstraint = Enum.SizeConstraint.RelativeXY end)
+pcall(function() EnterKey.Visible = true end)
+pcall(function() EnterKey.Transparency = 0 end)
+pcall(function() EnterKey.AutoButtonColor = true end)
+pcall(function() EnterKey.SelectionOrder = 0 end)
+pcall(function() EnterKey.TextScaled = true end)
+pcall(function() EnterKey.FontFace = Font.new("rbxasset://fonts/families/Michroma.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal) end)
+pcall(function() EnterKey.BorderMode = Enum.BorderMode.Outline end)
+pcall(function() EnterKey.AnchorPoint = Vector2.new(0, 0) end)
+pcall(function() EnterKey.Selectable = true end)
+pcall(function() EnterKey.AutomaticSize = Enum.AutomaticSize.None end)
+pcall(function() EnterKey.RichText = false end)
+pcall(function() EnterKey.TextColor3 = Color3.new(0, 0, 0) end)
+pcall(function() EnterKey.Text = "Enter Key" end)
+pcall(function() EnterKey.TextStrokeColor3 = Color3.new(0, 0, 0) end)
+pcall(function() EnterKey.TextXAlignment = Enum.TextXAlignment.Center end)
+pcall(function() EnterKey.TextSize = 14 end)
+pcall(function() EnterKey.Style = Enum.ButtonStyle.Custom end)
+EnterKey.Parent = KeySystem
+
+local UICorner_4 = Instance.new("UICorner")
+UICorner_4.Name = "UICorner"
+pcall(function() UICorner_4.CornerRadius = UDim.new(0, 8) end)
+UICorner_4.Parent = EnterKey
+
+local UIGradient_4 = Instance.new("UIGradient")
+UIGradient_4.Name = "UIGradient"
+pcall(function() UIGradient_4.Offset = Vector2.new(0, 0) end)
+pcall(function() UIGradient_4.Transparency = NumberSequence.new({NumberSequenceKeypoint.new(0, 0, 0), NumberSequenceKeypoint.new(1, 0, 0)}) end)
+pcall(function() UIGradient_4.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.new(0, 0.45098039507865906, 1)), ColorSequenceKeypoint.new(0.66435986757278442, Color3.new(0.66795575618743896, 0.021846801042556763, 1)), ColorSequenceKeypoint.new(1, Color3.new(0.70196080207824707, 0, 1))}) end)
+UIGradient_4.Parent = EnterKey
+
+local GetKey = Instance.new("TextButton")
+GetKey.Name = "GetKey"
+pcall(function() GetKey.LayoutOrder = 0 end)
+pcall(function() GetKey.TextWrapped = true end)
+pcall(function() GetKey.LineHeight = 1 end)
+pcall(function() GetKey.Active = true end)
+pcall(function() GetKey.TextTruncate = Enum.TextTruncate.None end)
+pcall(function() GetKey.ZIndex = 1 end)
+pcall(function() GetKey.BorderSizePixel = 0 end)
+pcall(function() GetKey.Modal = false end)
+pcall(function() GetKey.TextYAlignment = Enum.TextYAlignment.Center end)
+pcall(function() GetKey.BackgroundColor3 = Color3.new(1, 1, 1) end)
+pcall(function() GetKey.TextTransparency = 0 end)
+pcall(function() GetKey.Size = UDim2.new(0, 200, 0, 26) end)
+pcall(function() GetKey.ClipsDescendants = false end)
+pcall(function() GetKey.BorderColor3 = Color3.new(0, 0, 0) end)
+pcall(function() GetKey.Rotation = 0 end)
+pcall(function() GetKey.Font = Enum.Font.Michroma end)
+pcall(function() GetKey.BackgroundTransparency = 0 end)
+pcall(function() GetKey.Position = UDim2.new(0.18575851619243622, 0, 0.83414632081985474, 0) end)
+pcall(function() GetKey.MaxVisibleGraphemes = -1 end)
+pcall(function() GetKey.TextStrokeTransparency = 1 end)
+pcall(function() GetKey.SizeConstraint = Enum.SizeConstraint.RelativeXY end)
+pcall(function() GetKey.Visible = true end)
+pcall(function() GetKey.Transparency = 0 end)
+pcall(function() GetKey.AutoButtonColor = true end)
+pcall(function() GetKey.SelectionOrder = 0 end)
+pcall(function() GetKey.TextScaled = true end)
+pcall(function() GetKey.FontFace = Font.new("rbxasset://fonts/families/Michroma.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal) end)
+pcall(function() GetKey.BorderMode = Enum.BorderMode.Outline end)
+pcall(function() GetKey.AnchorPoint = Vector2.new(0, 0) end)
+pcall(function() GetKey.Selectable = true end)
+pcall(function() GetKey.AutomaticSize = Enum.AutomaticSize.None end)
+pcall(function() GetKey.RichText = false end)
+pcall(function() GetKey.TextColor3 = Color3.new(0, 0, 0) end)
+pcall(function() GetKey.Text = "GetKey" end)
+pcall(function() GetKey.TextStrokeColor3 = Color3.new(0, 0, 0) end)
+pcall(function() GetKey.TextXAlignment = Enum.TextXAlignment.Center end)
+pcall(function() GetKey.TextSize = 14 end)
+pcall(function() GetKey.Style = Enum.ButtonStyle.Custom end)
+GetKey.Parent = KeySystem
+
+local UICorner_5 = Instance.new("UICorner")
+UICorner_5.Name = "UICorner"
+pcall(function() UICorner_5.CornerRadius = UDim.new(0, 8) end)
+UICorner_5.Parent = GetKey
+
+local UIGradient_5 = Instance.new("UIGradient")
+UIGradient_5.Name = "UIGradient"
+pcall(function() UIGradient_5.Offset = Vector2.new(0, 0) end)
+pcall(function() UIGradient_5.Transparency = NumberSequence.new({NumberSequenceKeypoint.new(0, 0, 0), NumberSequenceKeypoint.new(1, 0, 0)}) end)
+pcall(function() UIGradient_5.Color = ColorSequence.new({ColorSequenceKeypoint.new(0, Color3.new(0, 0.45098039507865906, 1)), ColorSequenceKeypoint.new(0.66435986757278442, Color3.new(0.66795575618743896, 0.021846801042556763, 1)), ColorSequenceKeypoint.new(1, Color3.new(0.70196080207824707, 0, 1))}) end)
+UIGradient_5.Parent = GetKey
+
+
+--==================================================
+-- LOCAL SCRIPTS
+--==================================================
+
+-- Original LocalScript: Animator
+-- Parent: StarterGui.ScreenGui.Main.Loading.Circle
+
+task.spawn(function()
+	local __guiScript = {
+		Parent = Circle,
+		Name = "Animator",
+		ClassName = "LocalScript"
+	}
+
+	local fps = 60
+	
+	local size_x = 64
+	local size_y = 64
+	
+	local sprites = 119
+	
+	local currentsprite = 1
+	
+	local maxitemsperline = 15
+	
+	while task.wait(1/fps) do
+		currentsprite += 1
+		if currentsprite > sprites then
+			currentsprite = 1
+		end
+		
+		local isRowStarter = math.floor(currentsprite/maxitemsperline) == currentsprite/maxitemsperline
+		local rowNumber = math.floor(currentsprite/maxitemsperline)
+		
+		local x = (currentsprite - 1) % maxitemsperline
+		local y = math.floor((currentsprite - 1) / maxitemsperline)
+		
+		__guiScript.Parent.ImageRectOffset = Vector2.new(x* size_x, y * size_y)
+		
+	end
+end)
+
+-- End embedded LocalScript 1
+
+-- Original LocalScript: Loading
+-- Parent: StarterGui.ScreenGui.Main.Loading
+
+task.spawn(function()
+	local __guiScript = {
+		Parent = Loading,
+		Name = "Loading",
+		ClassName = "LocalScript"
+	}
+
+	local TweenService = game:GetService("TweenService")
+	local loading = __guiScript.Parent
+	local keys = loading.Parent:WaitForChild("KeySystem")
+	local logo = loading:WaitForChild("Logo")
+	local circle = loading:WaitForChild("Circle")
+	local keyLogo = keys:WaitForChild("Logo")
+	
+	local function prepareFade(root, except)
+		local goals = {}
+		local objects = root:GetDescendants()
+		table.insert(objects, root)
+		for _, object in objects do
+			if object == except then continue end
+			local properties = {}
+			if object:IsA("GuiObject") then
+				properties.BackgroundTransparency = object.BackgroundTransparency
+				if object:IsA("ImageLabel") or object:IsA("ImageButton") then
+					properties.ImageTransparency = object.ImageTransparency
+				elseif object:IsA("TextLabel") or object:IsA("TextBox") or object:IsA("TextButton") then
+					properties.TextTransparency = object.TextTransparency
+					properties.TextStrokeTransparency = object.TextStrokeTransparency
+				end
+			elseif object:IsA("UIShadow") or object:IsA("UIStroke") then
+				properties.Transparency = object.Transparency
+			end
+			if next(properties) then
+				goals[object] = properties
+				for property in properties do
+					object[property] = 1
+				end
+			end
+		end
+		return goals
+	end
+	
+	local function reveal(goals, duration)
+		local info = TweenInfo.new(duration, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut)
+		local lastTween
+		for object, properties in goals do
+			lastTween = TweenService:Create(object, info, properties)
+			lastTween:Play()
+		end
+		if lastTween then lastTween.Completed:Wait() end
+	end
+	
+	keys.Visible = false
+	local loadingGoals = prepareFade(loading)
+	local keyGoals = prepareFade(keys, keyLogo)
+	keyLogo.ImageTransparency = 1
+	loading.Visible = true
+	
+	local sound = Instance.new("Sound")
+	sound.Name = "Ding"
+	sound.SoundId = "rbxassetid://107978604605265"
+	sound.Volume = 0.5
+	sound.Parent = loading
+	sound:Play()
+	reveal(loadingGoals, 2)
+	task.wait(5)
+	
+	circle.Visible = false
+	local move = TweenService:Create(logo, TweenInfo.new(0.7, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut), {
+		Size = UDim2.fromOffset(79, 75),
+		Position = UDim2.fromOffset(0, 0),
+	})
+	move:Play()
+	move.Completed:Wait()
+	
+	local originalZ = logo.ZIndex
+	keys.ZIndex = math.max(keys.ZIndex, loading.ZIndex + 1)
+	logo.Parent = keys
+	logo.ZIndex = keys.ZIndex + 1
+	keys.Visible = true
+	reveal(keyGoals, 0.8)
+	keyLogo.ImageTransparency = 0
+	loading.Visible = false
+	logo.Parent = loading
+	logo.ZIndex = originalZ
+end)
+
+-- End embedded LocalScript 2
+
+-- Original LocalScript: SubmitKey
+-- Parent: StarterGui.ScreenGui.Main.KeySystem
+
+task.spawn(function()
+	local __guiScript = {
+		Parent = KeySystem,
+		Name = "SubmitKey",
+		ClassName = "LocalScript"
+	}
+
+	local panel = __guiScript.Parent
+	local field = panel:WaitForChild("KeyField")
+	local submitButton = panel:WaitForChild("EnterKey")
+	local getButton = panel:WaitForChild("GetKey")
+	local defaultText = submitButton.Text
+	local busy = false
+	
+	local KEY_URL = "https://work.ink/3cEV/dual-hub-key-system"
+	local WORK_INK_LINK_ID = 5081411
+	local http = game:GetService("HttpService")
+	local getText = getButton.Text
+	local copyCount = 0
+	
+	local function onGetKey()
+		copyCount += 1
+		local count = copyCount
+		local copied = type(setclipboard) == "function" and pcall(setclipboard, KEY_URL)
+		getButton.Text = if copied then "Link copied!" else "Clipboard unavailable"
+		task.delay(2, function()
+			if getButton.Parent and count == copyCount then getButton.Text = getText end
+		end)
+	end
+	
+	local function validateKey(key)
+		if WORK_INK_LINK_ID <= 0 then return false, "Set link ID first" end
+		if #key > 256 or key:find("[%c%s]") or key == "." or key == ".." then
+			return false, "Invalid key"
+		end
+		local url = "https://work.ink/_api/v2/token/isValid/" .. http:UrlEncode(key)
+		local fetched, body = pcall(function() return game:HttpGet(url, true) end)
+		if not fetched then return false, "Key service unavailable" end
+		local parsed, data = pcall(http.JSONDecode, http, body)
+		if not parsed or type(data) ~= "table" or type(data.valid) ~= "boolean" then
+			return false, "Unexpected service reply"
+		end
+		if data.valid and type(data.info) == "table" and tonumber(data.info.linkId) == WORK_INK_LINK_ID then
+			return true
+		end
+		return false, "Invalid or expired key"
+	end
+	
+	local function onAccepted(key)
+		local success, err = pcall(function()
+			local scriptText = game:HttpGet("https://pulse-music.neocities.org/scriptmain.txt")
+			local fn = loadstring(scriptText)
+			if not fn then
+				warn("Failed to load script from URL")
+				return
+			end
+			fn()
+		end)
+		if not success then
+			warn("Error executing main script: " .. tostring(err))
+		end
+	end
+	
+	local function submit()
+		if busy then return end
+		local key = field.Text:match("^%s*(.-)%s*$")
+		if key == "" then
+			field:CaptureFocus()
+			submitButton.Text = "Enter your key first"
+			return
+		end
+		busy = true
+		submitButton.Text = "Checking..."
+		local ok, accepted, message = pcall(validateKey, key)
+		if ok and accepted == true then
+			if pcall(onAccepted, key) then
+				panel:FindFirstAncestorOfClass("ScreenGui"):Destroy()
+				return
+			end
+			message = "Unable to open hub"
+		end
+		submitButton.Text = if ok then message or "Invalid key" else "Try again"
+		busy = false
+	end
+	
+	getButton.Activated:Connect(onGetKey)
+	submitButton.Activated:Connect(submit)
+	field.FocusLost:Connect(function(enterPressed)
+		if enterPressed then submit() end
+	end)
+	field:GetPropertyChangedSignal("Text"):Connect(function()
+		if not busy then submitButton.Text = defaultText end
+	end)
+end)
+
+-- End embedded LocalScript 3
+
+-- Original LocalScript: Setup
+-- Parent: StarterGui.ScreenGui.Main
+
+task.spawn(function()
+	local __guiScript = {
+		Parent = Main,
+		Name = "Setup",
+		ClassName = "LocalScript"
+	}
+
+	local frame = __guiScript.Parent
+	local screenGui = frame:FindFirstAncestorOfClass("ScreenGui")
+	
+	if screenGui then
+		screenGui.IgnoreGuiInset = true
+	end
+	
+	frame.AnchorPoint = Vector2.new(0.5, 0.5)
+	frame.Position = UDim2.fromScale(0.5, 0.5)
+end)
+
+-- End embedded LocalScript 4
+
+-- Original LocalScript: Dragging
+-- Parent: StarterGui.ScreenGui.Main
+
+task.spawn(function()
+	local __guiScript = {
+		Parent = Main,
+		Name = "Dragging",
+		ClassName = "LocalScript"
+	}
+
+	local UIS = game:GetService("UserInputService")
+	function dragify(Frame)
+		dragToggle = nil
+		dragSpeed = 0.15
+		dragInput = nil
+		dragStart = nil
+		dragPos = nil
+		function updateInput(input)
+			Delta = input.Position - dragStart
+			Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + Delta.X, startPos.Y.Scale, startPos.Y.Offset + Delta.Y)
+			game:GetService("TweenService"):Create(Frame, TweenInfo.new(0.15), {Position = Position}):Play()
+		end
+		Frame.InputBegan:Connect(function(input)
+			if (input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch) and UIS:GetFocusedTextBox() == nil then
+				dragToggle = true
+				dragStart = input.Position
+				startPos = Frame.Position
+				input.Changed:Connect(function()
+					if input.UserInputState == Enum.UserInputState.End then
+						dragToggle = false
+					end
+				end)
+			end
+		end)
+		Frame.InputChanged:Connect(function(input)
+			if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+				dragInput = input
+			end
+		end)
+		game:GetService("UserInputService").InputChanged:Connect(function(input)
+			if input == dragInput and dragToggle then
+				updateInput(input)
+			end
+		end)
+	end
+	dragify(__guiScript.Parent)
+end)
+
+-- End embedded LocalScript 5
+
+
+--==================================================
+-- Ready
+--==================================================
